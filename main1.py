@@ -21,8 +21,8 @@ students=[
 
 def get_all_data():
     return students
-@app.get("/student/{id}")
 
+@app.get("/student/{id}")
 def get_by_id(id:int):
     for student in students:
         if student.id==id:
